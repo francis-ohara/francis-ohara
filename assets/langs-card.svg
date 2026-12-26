@@ -9,19 +9,19 @@
   <text x="24" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#58a6ff">Most Used Languages</text>
   <clipPath id="bar"><rect x="24" y="72" width="292" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-  <rect x="24.0" y="72" width="93.0" height="10" fill="#3572A5"/>
-  <rect x="117.0" y="72" width="62.0" height="10" fill="#3178c6"/>
-  <rect x="179.0" y="72" width="47.7" height="10" fill="#b07219"/>
-  <rect x="226.7" y="72" width="24.8" height="10" fill="#555555"/>
-  <rect x="251.6" y="72" width="18.5" height="10" fill="#f1e05a"/>
-  <rect x="270.1" y="72" width="13.6" height="10" fill="#adb2cb"/>
+  <rect x="24.0" y="72" width="92.4" height="10" fill="#3572A5"/>
+  <rect x="116.4" y="72" width="63.4" height="10" fill="#3178c6"/>
+  <rect x="179.8" y="72" width="47.4" height="10" fill="#b07219"/>
+  <rect x="227.3" y="72" width="24.7" height="10" fill="#555555"/>
+  <rect x="252.0" y="72" width="18.4" height="10" fill="#f1e05a"/>
+  <rect x="270.4" y="72" width="13.5" height="10" fill="#adb2cb"/>
   </g>
   <circle cx="29" cy="108" r="5" fill="#3572A5"/>
-  <text x="41" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c9d1d9">Python <tspan fill="#9198a1">31.8%</tspan></text>
+  <text x="41" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c9d1d9">Python <tspan fill="#9198a1">31.7%</tspan></text>
   <circle cx="181" cy="108" r="5" fill="#3178c6"/>
-  <text x="193" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c9d1d9">TypeScript <tspan fill="#9198a1">21.2%</tspan></text>
+  <text x="193" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c9d1d9">TypeScript <tspan fill="#9198a1">21.7%</tspan></text>
   <circle cx="29" cy="134" r="5" fill="#b07219"/>
-  <text x="41" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c9d1d9">Java <tspan fill="#9198a1">16.3%</tspan></text>
+  <text x="41" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c9d1d9">Java <tspan fill="#9198a1">16.2%</tspan></text>
   <circle cx="181" cy="134" r="5" fill="#555555"/>
   <text x="193" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c9d1d9">C <tspan fill="#9198a1">8.5%</tspan></text>
   <circle cx="29" cy="160" r="5" fill="#f1e05a"/>
